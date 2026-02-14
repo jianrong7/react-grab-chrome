@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "React Grab Side Panel Agent",
+  "description": "Chat with an agent and send selected DOM elements from pages.",
+  "version": "0.1.0",
+  "permissions": ["sidePanel", "storage", "activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "React Grab Agent"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}

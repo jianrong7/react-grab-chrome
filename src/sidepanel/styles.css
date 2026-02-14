@@ -1,0 +1,160 @@
+:root {
+  color-scheme: light;
+  font-family: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top right, #f8f2dd 0%, #f6f8ff 40%, #f2f6f2 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 360px;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-rows: auto auto auto 1fr auto auto;
+  gap: 10px;
+  min-height: 100vh;
+  padding: 12px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.app-header p {
+  margin: 2px 0 0;
+  color: #4a5560;
+  font-size: 12px;
+}
+
+.settings-panel,
+.controls-panel,
+.composer-panel,
+.messages-panel,
+.status-panel {
+  border: 1px solid #d8dde8;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.88);
+  padding: 10px;
+}
+
+.settings-panel {
+  display: grid;
+  gap: 8px;
+}
+
+.settings-panel label {
+  display: grid;
+  gap: 4px;
+  font-size: 12px;
+}
+
+input,
+textarea,
+button {
+  font: inherit;
+}
+
+input,
+textarea {
+  border: 1px solid #c2cbdb;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  background: linear-gradient(135deg, #2166d8 0%, #0f8d76 100%);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button[disabled] {
+  background: #98a6c3;
+  cursor: not-allowed;
+}
+
+.controls-panel {
+  display: grid;
+  gap: 8px;
+}
+
+.snapshot-chip {
+  border-radius: 8px;
+  background: #eef4ff;
+  color: #204173;
+  font-size: 12px;
+  padding: 8px;
+  overflow-wrap: anywhere;
+}
+
+.messages-panel {
+  display: grid;
+  gap: 8px;
+  overflow: auto;
+  align-content: start;
+}
+
+.message {
+  border-radius: 10px;
+  padding: 8px;
+  border: 1px solid #d6dbe6;
+}
+
+.message-user {
+  background: #eff8ff;
+}
+
+.message-assistant {
+  background: #f6f7ef;
+}
+
+.message-meta,
+.message-status {
+  font-size: 11px;
+  text-transform: uppercase;
+  color: #566070;
+}
+
+.message-content {
+  margin: 4px 0;
+  white-space: pre-wrap;
+}
+
+.composer-panel {
+  display: grid;
+  gap: 8px;
+}
+
+.composer-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.status-panel {
+  font-size: 12px;
+  color: #344154;
+}
+
+.muted {
+  color: #6e7788;
+  font-size: 12px;
+}
